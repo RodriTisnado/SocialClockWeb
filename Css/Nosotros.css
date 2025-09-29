@@ -1,0 +1,274 @@
+.fondo-principal {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* ocupa toda la pantalla */
+    background-image: url('../img/Frame 29.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fondo-principal::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.2); /* oscurece ligeramente el fondo*/
+}
+
+.navbar {
+  transition: all 0.3s ease;
+  height: 70px;
+}
+
+.nav-link {
+  color: #0A1338 !important;
+  font-weight: 600;
+  margin-right: 1.5rem;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0%;
+  background: #5BC0EB; /* línea azul celeste */
+  transition: 0.3s;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(10,19,56,0.9)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
+
+h1, h2, h3, 
+.por-que-creado-title, 
+.Que-es-titulo, 
+.Por-que-titulo-importante {
+    font-family: 'Aboreto';
+}
+
+p, li 
+.nosotros-text{
+    font-family: 'Urbanist', sans-serif;
+    font-size: 20px;
+}
+
+.espacio-nosotros{
+    padding-top: 60px;
+}
+/* Sección Nació nuestro proyecto */
+.nacio-section {
+    background-image: url('../img/Frame 32.png'); /* tu imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 6rem 2rem;
+}
+
+.nacio-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55); /* recuadro negro translúcido */
+    z-index: 0;
+}
+
+.nacio-title {
+    font-family: 'Aboreto', cursive;
+    font-size: 2.8rem;
+    position: relative;
+    z-index: 1;
+}
+
+.nacio-text {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 1.3rem;
+    position: relative;
+    z-index: 1;
+}
+
+p, 
+.por-que-creado-text, 
+.Que-es-text-box, 
+.Por-que-text {
+    font-family: 'Urbanist', sans-serif;
+}
+
+.contenido-blanco {
+    background-color: #FFFFFF;
+    padding: 4rem 2rem;
+}
+
+.contenido-imagen {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Recuadros de contenido */
+.contenido-recuadro {
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Objetivos */
+.objetivos-recuadro {
+    background-color: #D9C8B7;
+}
+
+/* Misión */
+.mision-recuadro {
+    background-color: #F5EBE0;
+}
+
+/* Visión */
+.vision-recuadro {
+    background-color: #D9C8B7;
+}
+
+.h2 ,.objetivos-recuadro, .vision-recuadro{
+    color: #FFFFFF;
+}
+/* Títulos de recuadro */
+.contenido-recuadro h2 {
+    font-family: 'Aboreto';
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+
+
+/* Texto de recuadro */
+.contenido-recuadro p, li {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: black;
+}
+
+.nacio-section {
+    background-image: url('..//img/Frame\ 30\ \(1\).png'); /* tu imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 6rem 2rem;
+}
+
+.nacio-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55); /* recuadro negro translúcido */
+    z-index: 0;
+}
+
+.nacio-title {
+    font-family: 'Aboreto', cursive;
+    font-size: 2.8rem;
+    position: relative;
+    z-index: 1;
+}
+
+.nacio-text {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 1.3rem;
+    position: relative;
+    z-index: 1;
+}
+
+.nosotros-title {
+    font-family: 'Aboreto', cursive;
+    font-size: 3rem;
+    color: #A3B5C3; /* celeste */
+    position: relative;
+    z-index: 1;
+}
+
+.nosotros-card {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+
+.site-footer {
+    background-color: #4A6080; /* azul oscuro */
+    color: #FFFFFF;
+    padding: 3rem 2rem;
+}
+
+.site-footer h3 {
+    margin-bottom: 1rem;
+    font-family: 'Aboreto',;
+}
+
+.site-footer p {
+    margin-bottom: 0.5rem;
+    font-family: 'Urbanist', sans-serif;
+}
+
+.social-links a {
+    color: #FFFFFF;
+    margin-right: 1rem;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+}
+
+.social-links a img {
+    width: 128px; 
+    height: 128px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.2s;
+}
+
+.social-links a img:hover {
+    transform: scale(1.2);
+}
+
+.site-footer p,
+.site-footer ul li {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 1.1rem; 
+    margin-bottom: 0.5rem;
+    color: #FFFFFF;
+}
+
+.site-footer ul {
+    padding-left: 1rem;
+}
+
+.site-footer h5 {
+    margin-bottom: 1rem;
+    font-family: 'Aboreto';
+    font-size: 1.8rem; 
+}
+
+.separador-Testimonios {
+    background-color: #FFFFFF; /* espacio blanco */
+    height: 50px; 
+    width: 100%;
+}
